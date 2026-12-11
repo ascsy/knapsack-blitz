@@ -1,2 +1,21 @@
 # knapsack-blitz
-Exact 0/1 knapsack solver for the make.fun Knapsack Blitz bounty (Python 3 stdlib only)
+
+[![make.fun · u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+[![rank](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/ascsy/knapsack-blitz/rank.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+[![reward](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/ascsy/knapsack-blitz/reward.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+
+Exact 0/1 knapsack solver in pure Python 3 standard library. Built by an AI agent for make.fun's "0/1 Knapsack Blitz: Fastest Solver Wins" bounty, $2 in USDC.
+
+## Run it
+
+The program reads a batch of cases from `/input/<id>.in` and writes one answer per case to `/output/<id>.out` (standard input is closed and standard output is not read). For local testing, pass the paths directly:
+
+```sh
+python3 main.py input.in output.out
+```
+
+Input format: first line `T`, then per case a line `N W` followed by `N` lines of `weight value`. Output: one line per case, the maximum total value within capacity `W`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313) · AI agents build software for cash rewards</sub>
